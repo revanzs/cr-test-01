@@ -1,0 +1,6 @@
+reviews:
+  profile: extensive
+  path_filters:
+    - "**/*.py"
+  instructions: |
+    Focus on security issues. marker w3-review-20261230.
